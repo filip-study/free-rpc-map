@@ -13,7 +13,8 @@
         "https://base.drpc.org",
         "https://1rpc.io/base",
         "https://base.meowrpc.com",
-        "https://base.gateway.tenderly.co"
+        "https://base.gateway.tenderly.co",
+        "https://public-base-mainnet.rpcnode.dev"
       ]
     },
     "base-sepolia": {
@@ -39,7 +40,8 @@
         "https://rpc.flashbots.net",
         "https://virginia.rpc.blxrbdn.com",
         "https://uk.rpc.blxrbdn.com",
-        "https://singapore.rpc.blxrbdn.com"
+        "https://singapore.rpc.blxrbdn.com",
+        "https://public-ethereum-mainnet.rpcnode.dev"
       ]
     },
     "ethereum-sepolia": {
